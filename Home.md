@@ -20,7 +20,7 @@ This page will explain how the code works for this project.
 [`if else conditional statement`](https://www.w3schools.com/js/js_if_else.asp)
 [`Js Best Practices`](https://www.w3schools.com/js/js_best_practices.asp)
 [`JS Style guide`](https://www.w3schools.com/js/js_conventions.asp)
-[``]()
+[`switch statment`](https://www.w3schools.com/js/js_switch.asp)
 [`break statement`](https://www.w3schools.com/js/js_break.asp)
 [`return`](https://www.w3schools.com/jsref/jsref_return.asp)
 ***
